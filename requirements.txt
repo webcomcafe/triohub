@@ -1,0 +1,8 @@
+Django~=6.0
+gunicorn
+psycopg2-binary
+whitenoise
+python-decouple
+django-environ
+django-tenants
+watchfiles
